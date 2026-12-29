@@ -160,8 +160,8 @@
       <?= csrf_field() ?>
 
       <div class="form-group">
-        <label for="username">User Name</label>
-        <input type="text" id="username" name="username" placeholder="johndoe" value="<?= old('username') ?>" required>
+        <label for="user_name">User Name</label>
+        <input type="text" id="username" name="user_name" placeholder="johndoe" value="<?= old('user_name') ?>" required>
       </div>
 
       <div class="form-group">
