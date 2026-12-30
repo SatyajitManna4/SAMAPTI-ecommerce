@@ -7,7 +7,6 @@ use App\Models\CartModel;
 
 class ProductController extends BaseController
 {
-    // 1. Load Homepage with Products & Cart Count from DB
     public function index()
     {
         $productModel = new ProductModel();
@@ -16,9 +15,13 @@ class ProductController extends BaseController
 
         $products = $productModel->findAll();
 
-        // Get cart count for logged-in user (0 if guest)
-        $cartItems = $userId ? $cartModel->where('user_id', $userId)->findAll() : [];
-        $cartCount = array_sum(array_column($cartItems, 'quantity'));
+        if ($userId) {
+            $cartItems = $cartModel->where('user_id', $userId)->findAll();
+            $cartCount = array_sum(array_column($cartItems, 'quantity'));
+        } else {
+            $cartItems = session()->get('cart') ?? [];
+            $cartCount = array_sum(array_column($cartItems, 'quantity'));
+        }
 
         return view('homepage', [
             'products'  => $products,
@@ -26,18 +29,11 @@ class ProductController extends BaseController
         ]);
     }
 
-    // 2. Add Product to DB Cart
     public function addToCart()
     {
         $userId = session()->get('user_id');
 
-        // Redirect to login if user is not signed in (required by carts_user_id_foreign)
-        if (! $userId) {
-            return redirect()->to(base_url('login'))->with('error', 'Please sign in to add items to your cart.');
-        }
-
         $productModel = new ProductModel();
-        $cartModel    = new CartModel();
         $productId    = (int) $this->request->getPost('id');
 
         $product = $productId > 0 ? $productModel->find($productId) : null;
@@ -46,8 +42,28 @@ class ProductController extends BaseController
             return redirect()->to(base_url('cart'))->with('error', 'That product is no longer available.');
         }
 
-        // Check if item already exists in cart for this user
-        $existing = $cartModel->where('user_id', $userId)
+        if (! $userId) {
+            $cart = session()->get('cart') ?? [];
+
+            if (isset($cart[$productId])) {
+                $cart[$productId]['quantity']++;
+            } else {
+                $cart[$productId] = [
+                    'name'     => $product['product_name'],
+                    'price'    => $product['price'],
+                    'image'    => $product['product_image'],
+                    'quantity' => 1,
+                ];
+            }
+
+            session()->set('cart', $cart);
+
+            return redirect()->to(base_url('homepage'));
+        }
+
+        $cartModel = new CartModel();
+
+        $existing = $cartModel->where('user_id', $userId) //already in cart
                               ->where('product_id', $productId)
                               ->first();
 
@@ -67,23 +83,22 @@ class ProductController extends BaseController
         }
 
         if (! $saved) {
-            return redirect()->to(base_url('cart'))->with('error', 'Unable to add this product to your cart.');
+            return redirect()->to(base_url('homepage'))->with('error', 'Unable to add this product to your cart.');
         }
 
-        return redirect()->to(base_url('cart'));
+        return redirect()->to(base_url('homepage'));
     }
 
-    // 3. View Cart Page from DB
     public function viewCart()
     {
         $userId = session()->get('user_id');
 
-        if (! $userId) {
-            return redirect()->to(base_url('login'))->with('error', 'Please sign in to view your cart.');
+        if ($userId) {
+            $cartModel = new CartModel();
+            $cart      = $cartModel->where('user_id', $userId)->findAll();
+        } else {
+            $cart = session()->get('cart') ?? [];
         }
-
-        $cartModel = new CartModel();
-        $cart      = $cartModel->where('user_id', $userId)->findAll();
 
         $totalQty   = 0;
         $totalPrice = 0;
@@ -101,22 +116,37 @@ class ProductController extends BaseController
         ]);
     }
 
-    // 4. Increase or Decrease Cart Item Quantity in DB
     public function updateCart()
     {
         $userId = session()->get('user_id');
-        if (! $userId) {
-            return redirect()->to(base_url('login'))->with('error', 'Please sign in to update your cart.');
-        }
-
-        $cartModel = new CartModel();
-        $rowId     = (int) $this->request->getPost('id');
-        $action    = $this->request->getPost('action');
+        $rowId  = (int) $this->request->getPost('id');
+        $action = $this->request->getPost('action');
 
         if (! in_array($action, ['increase', 'decrease'], true)) {
             return redirect()->to(base_url('cart'))->with('error', 'Invalid cart quantity action.');
         }
 
+        if (! $userId) {
+            $cart = session()->get('cart') ?? [];
+
+            if (! isset($cart[$rowId])) {
+                return redirect()->to(base_url('cart'))->with('error', 'The selected cart item could not be found.');
+            }
+
+            if ($action === 'increase') {
+                $cart[$rowId]['quantity']++;
+            } elseif ($cart[$rowId]['quantity'] <= 1) {
+                unset($cart[$rowId]);
+            } else {
+                $cart[$rowId]['quantity']--;
+            }
+
+            session()->set('cart', $cart);
+
+            return redirect()->to(base_url('cart'));
+        }
+
+        $cartModel = new CartModel();
         $item = $rowId > 0
             ? $cartModel->where('user_id', $userId)->where('id', $rowId)->first()
             : null;
@@ -144,16 +174,25 @@ class ProductController extends BaseController
         return redirect()->to(base_url('cart'));
     }
 
-    // 5. Remove Item from DB Cart
     public function removeCart()
     {
         $userId = session()->get('user_id');
+        $rowId = (int) $this->request->getPost('id');
+
         if (! $userId) {
-            return redirect()->to(base_url('login'))->with('error', 'Please sign in to update your cart.');
+            $cart = session()->get('cart') ?? [];
+
+            if ($rowId <= 0 || ! isset($cart[$rowId])) {
+                return redirect()->to(base_url('cart'))->with('error', 'The selected cart item could not be removed.');
+            }
+
+            unset($cart[$rowId]);
+            session()->set('cart', $cart);
+
+            return redirect()->to(base_url('cart'));
         }
 
         $cartModel = new CartModel();
-        $rowId     = (int) $this->request->getPost('id');
 
         if ($rowId <= 0 || ! $cartModel->where('user_id', $userId)->where('id', $rowId)->delete()) {
             return redirect()->to(base_url('cart'))->with('error', 'The selected cart item could not be removed.');
@@ -162,7 +201,6 @@ class ProductController extends BaseController
         return redirect()->to(base_url('cart'));
     }
 
-    // 6. Place Order & Clear DB Cart
     public function placeOrder()
     {
         $userId    = session()->get('user_id');

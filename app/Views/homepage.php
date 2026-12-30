@@ -9,14 +9,14 @@ $cartCount = $cartCount ?? 0;
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Featured Products</title>
   <!-- Bootstrap 5 CSS -->
-  <link href="https://jsdelivr.net" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
   <style>
     body {
       background-color: #f1f3f6;
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
     }
-
-    /* Navbar */
     .navbar {
       background-color: #2874f0;
       box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
@@ -26,7 +26,6 @@ $cartCount = $cartCount ?? 0;
       align-items: center;
     }
     .nav-right-icons {
-      width: 100%;
       display: flex;
       justify-content: flex-end;
       align-items: center;
@@ -64,8 +63,28 @@ $cartCount = $cartCount ?? 0;
       border: 1px solid #ffffff;
     }
 
-    /* Flipkart-style White Product Box */
+    .product-grid {
+      display: grid;
+      padding: 0 70px 0 70px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-auto-rows: 1fr;
+      gap: 24px;
+    }
+    .product-item {
+      min-width: 0;
+    }
+    @media (max-width: 768px) {
+      .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (max-width: 480px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+    }
     .product-box {
+      box-sizing: border-box;
       background-color: #ffffff;
       border: 1px solid #e0e0e0;
       border-radius: 4px;
@@ -122,60 +141,49 @@ $cartCount = $cartCount ?? 0;
 </head>
 <body>
 
-  <!-- Navbar with Clickable Login Photo & Cart Photo -->
-  <!-- Navbar with Clickable Login/Logout & Cart Photo -->
+ 
 <nav class="navbar">
+  <h2>E-Cart</h2>
     <div class="nav-right-icons">
-        
         <?php if (!session()->has('user_id')): ?>
-            <!-- Login Photo (Shows ONLY when NOT logged in) -->
+
             <a href="<?= base_url('login') ?>" class="nav-logo-link" title="Sign In">
                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQviDwAhQziIC7799R1Ll4STmKmtAbEIGh0mXheu8m7Ng&s=10" class="nav-logo-img" alt="Login">
             </a>
         <?php else: ?>
-            <!-- Logout Button (Shows ONLY when logged in) -->
+            
             <a href="<?= base_url('logout') ?>" class="btn btn-light btn-sm fw-semibold px-3 rounded-1" style="color: #2874f0;" title="Logout">
                <button> Logout </button>
             </a>
         <?php endif; ?>
 
-        <!-- Cart Photo (Opens /cart when clicked) -->
         <a href="<?= base_url('cart') ?>" class="nav-logo-link" title="Cart">
             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDEldb2UlkPAICqO_-EPjEkEZx5wXGloY4gy6Kax90HQ&s=10" class="nav-logo-img" alt="Cart">
-            <span class="cart-badge"><?= $cartCount ?? 0 ?></span>
+            <?php if (!empty($cartCount) && $cartCount > 0): ?>
+                    <span class="cart-badge"><?= $cartCount ?></span>
+             <?php endif; ?>
         </a>
 
     </div>
 </nav>
 
-
-  <!-- Product Section (Loaded Dynamically from Database Seeder) -->
   <div class="container py-5" id="featured-products">
-    <h2 class="fs-4 fw-bold mb-4 text-dark">Featured Products</h2>
+    <h2 class="fs-4 fw-bold mb-4 text-dark" style='padding: 0 70px 0 70px;'>Products</h2>
     
     <?php if (empty($products)): ?>
       <div class="alert alert-warning">
         No products found. Run <code>php spark db:seed ProductSeeder</code> to populate your database.
       </div>
     <?php else: ?>
-      <div class="row g-4 row-cols-1 row-cols-md-3" style="display: flex;">
+      <div class="product-grid">
         
         <?php foreach ($products as $product): ?>
-          <div class="col">
+          <div class="product-item">
             <div class="product-box">
-              <!-- 1. Product Name -->
-              <h3 class="product-title"><?= esc($product['product_name']) ?></h3>
-              
-              <!-- 2. Product Image -->
               <img src="<?= esc($product['product_image']) ?>" class="product-img" alt="<?= esc($product['product_name']) ?>">
-              
-              <!-- 3. Product Description -->
+              <h3 class="product-title"><?= esc($product['product_name']) ?></h3>
               <p class="product-desc"><?= esc($product['product_description'] ?? '') ?></p>
-              
-              <!-- 4. Price -->
               <div class="product-price">₹<?= number_format((float) $product['price']) ?></div>
-              
-              <!-- 5. Add to Cart Button -->
               <form action="<?= base_url('cart/add') ?>" method="POST">
                 <?= csrf_field() ?>
                 <input type="hidden" name="id" value="<?= esc($product['id']) ?>">
