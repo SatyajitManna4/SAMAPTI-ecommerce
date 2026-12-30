@@ -12,7 +12,6 @@
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             color: #212121;
         }
-        /* Flipkart Blue Navbar */
         .navbar {
             background-color: #2874f0;
             box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
@@ -45,13 +44,11 @@
             padding: 2px;
             box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
         }
-        /* Flipkart White Cards */
         .fk-card {
             background-color: #ffffff;
             border-radius: 2px;
             box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.12);
         }
-        /* Cart Item Row */
         .cart-item {
             padding: 24px;
             border-bottom: 1px solid #f0f0f0;
@@ -65,7 +62,6 @@
             object-fit: contain;
             flex-shrink: 0;
         }
-        /* Quantity Controls */
         .qty-btn {
             width: 28px;
             height: 28px;
@@ -109,7 +105,6 @@
         .remove-btn:hover {
             color: #2874f0;
         }
-        /* Bottom Place Order Bar */
         .place-order-bar {
             padding: 16px 24px;
             background: #ffffff;
@@ -132,7 +127,6 @@
             background-color: #e85811;
             color: #ffffff;
         }
-        /* Right Column Price Details */
         .price-header {
             padding: 14px 24px;
             border-bottom: 1px solid #f0f0f0;
@@ -145,6 +139,18 @@
             padding: 20px 24px;
         }
         .price-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 16px;
+            font-size: 0.95rem;
+        }
+        .coupon {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 16px;
+            font-size: 0.95rem;
+        }
+        .fee {
             display: flex;
             justify-content: space-between;
             margin-bottom: 16px;
@@ -169,7 +175,6 @@
 </head>
 <body>
 
-    <!-- Navbar -->
     <nav class="navbar">
         <div class="nav-wrapper">
             <a href="<?= base_url('/') ?>" class="back-link">&larr; Continue Shopping</a>
@@ -181,7 +186,6 @@
         </div>
     </nav>
 
-    <!-- Main Cart Layout -->
     <div class="container py-4">
         <?php if (session()->getFlashdata('orderSuccess')): ?>
             <div class="alert alert-success rounded-1 mb-3">
@@ -195,7 +199,6 @@
         <?php endif; ?>
 
         <div class="row g-3">
-            <!-- Left Column: Cart Items -->
             <div class="col-lg-8">
                 <div class="fk-card">
                     <div class="p-3 border-bottom fw-bold fs-6">
@@ -215,7 +218,7 @@
                         ?>
                         <?php foreach ($cart as $id => $item): ?>
                             <?php 
-                                // Fallback keys in case your controller uses slightly different naming
+
                                 $name  = $item['name'] ?? $item['product_name'] ?? 'Product';
                                 $price = $item['price'] ?? 0;
                                 $qty   = $item['quantity'] ?? $item['qty'] ?? 1;
@@ -225,7 +228,6 @@
                                 $totalAmount += $subtotal;
                                 $totalItems += $qty;
 
-                                // Handle both full URLs and local upload filenames
                                 $imgSrc = (strpos($image, 'http') === 0) ? $image : base_url('uploads/' . $image);
                             ?>
                             <div class="cart-item">
@@ -260,8 +262,6 @@
                                 </div>
                             </div>
                         <?php endforeach; ?>
-
-                        <!-- Place Order Button Bar -->
                         <div class="place-order-bar">
                             <form action="<?= base_url('cart/order') ?>" method="POST">
                                 <?= csrf_field() ?>
@@ -271,15 +271,34 @@
                     <?php endif; ?>
                 </div>
             </div>
-
-            <!-- Right Column: Price Details -->
             <?php if (!empty($cart)): ?>
                 <div class="col-lg-4">
                     <div class="fk-card">
                         <div class="price-header">Price Details</div>
                         <div class="price-body">
                             <div class="price-row">
-                                <span>Price (<?= $totalItems ?> <?= $totalItems > 1 ? 'items' : 'item' ?>)</span>
+                                <span>Total MRP  (<?= $totalItems ?> <?= $totalItems > 1 ? 'items' : 'item' ?>)</span>
+                                <span>₹<?= number_format($totalAmount, 2) ?></span>
+                            </div>
+                            <div class="coupon">
+                                <span>Coupon Discount</span>
+                                <span>
+                                    <a href="<?= base_url('Apply Coupon') ?>" title="Apply Coupon" class="text-pink text-decoration-none fw-semibold">
+                                        Apply Coupon
+                                    </a>
+                                </span>   
+                            </div>
+                            <div class="fee">
+                                <span>Platform Fee
+                                <a href="<?= base_url('Know More') ?>" title="Know More" class="text-pink text-decoration-none fw-bold" style= 'font-size: x-small;'>
+                                    Know More
+                                </a>
+                                </span>
+                                <span>₹0</span>
+                            </div>
+                            <hr>
+                            <div class="price-row">
+                                <span> Total Amount </span>
                                 <span>₹<?= number_format($totalAmount, 2) ?></span>
                             </div>
                         </div>
@@ -289,4 +308,5 @@
         </div>
     </div>
 </body>
-</html>    
+</html>  
+  

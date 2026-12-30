@@ -12,7 +12,6 @@ class CartController extends BaseController
             $cartModel = new CartModel();
             $dbItems = $cartModel->where('user_id', session()->get('user_id'))->findAll();
 
-            // Format DB rows to match your session array structure
             $cart = [];
             foreach ($dbItems as $row) {
                 $cart[$row['product_id']] = [
@@ -64,7 +63,7 @@ class CartController extends BaseController
                     'name'       => $name,
                     'price'      => $price,
                     'image'      => $image,
-                    'quantity'        => 1,
+                    'quantity'   => 1,
                 ]);
             }
         } else {
@@ -75,10 +74,10 @@ class CartController extends BaseController
                 $cart[$id]['quantity'] += 1;
             } else {
                 $cart[$id] = [
-                    'name'  => $name,
-                    'price' => $price,
-                    'image' => $image,
-                    'quantity'   => 1,
+                    'name'      => $name,
+                    'price'     => $price,
+                    'image'     => $image,
+                    'quantity'  => 1,
                 ];
             }
 

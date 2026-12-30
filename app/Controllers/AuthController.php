@@ -4,7 +4,8 @@ namespace App\Controllers;
 
 use App\Controllers\BaseController;
 use App\Models\UserModel;
-use App\Models\CartModel; // Make sure this matches your Cart Model name
+use App\Models\CartModel;
+use App\Models\ProductModel;
 
 class AuthController extends BaseController
 {
@@ -27,6 +28,9 @@ class AuthController extends BaseController
         $user = $userModel->where('user_email', $email)->first();
 
         if ($user && password_verify($password, $user['password'])) {
+            $sessionCart = session()->get('cart');
+            $hasGuestCart = is_array($sessionCart) && ! empty($sessionCart);
+
             session()->set([
                 'user_id'    => $user['id'],
                 'user_name'  => $user['user_name'],
@@ -34,42 +38,58 @@ class AuthController extends BaseController
                 'isLoggedIn' => true,
             ]);
 
-            // Sync guest session cart into database upon login
-            $sessionCart = session()->get('cart');
-
-            if (!empty($sessionCart) && is_array($sessionCart)) {
+            if ($hasGuestCart) {
                 $cartModel = new CartModel();
+                $productModel = new ProductModel();
+                $db = db_connect();
+                $db->transBegin();
 
                 foreach ($sessionCart as $key => $item) {
-                    $productId      = $item['product_id'] ?? $key;
-                    $quantity       = $item['quantity'] ?? $item['quantity'] ?? 1;
+                    $productId = (int) ($item['product_id'] ?? $key);
+                    $quantity = (int) ($item['quantity'] ?? 0);
+                    $product = $productId > 0 ? $productModel->find($productId) : null;
 
-                    // Check if user already has this product in the database
+                    if (! $product || $quantity < 1) {
+                        $db->transRollback();
+                        return redirect()->to(base_url('cart'))->with('error', 'Unable to save your cart. One of its products is no longer available.');
+                    }
+
                     $existing = $cartModel->where([
                         'user_id'    => $user['id'],
                         'product_id' => $productId,
                     ])->first();
 
                     if ($existing) {
-                        // Add guest quantity to existing DB quantity
-                        $cartModel->update($existing['id'], [
+                        $saved = $cartModel->update($existing['id'], [
                             'quantity' => $existing['quantity'] + $quantity,
                         ]);
                     } else {
-                        // Insert new row into DB
-                        $cartModel->insert([
-                            'user_id'    => $user['id'],
-                            'product_id' => $productId,
-                            'quantity'   => $quantity,
+                        $saved = $cartModel->insert([
+                            'user_id'       => $user['id'],
+                            'product_id'    => $productId,
+                            'product_name'  => $product['product_name'],
+                            'price'         => $product['price'],
+                            'product_image' => $product['product_image'],
+                            'quantity'      => $quantity,
                         ]);
+                    }
+
+                    if (! $saved) {
+                        $db->transRollback();
+                        return redirect()->to(base_url('cart'))->with('error', 'Unable to save your cart. Please try again.');
                     }
                 }
 
-                // Clear temporary guest session cart so items aren't duplicated
+                if (! $db->transStatus()) {
+                    $db->transRollback();
+                    return redirect()->to(base_url('cart'))->with('error', 'Unable to save your cart. Please try again.');
+                }
+
+                $db->transCommit();
                 session()->remove('cart');
             }
 
-            return redirect()->to('/homepage');
+            return redirect()->to($hasGuestCart ? base_url('cart') : base_url('homepage'));
         }
 
         return redirect()->back()->withInput()->with('error', 'Invalid email or password.');
@@ -111,6 +131,6 @@ class AuthController extends BaseController
     public function logout()
     {
         session()->destroy();
-        return redirect()->to('/login')->with('success', 'Logged out successfully.');
+        return redirect()->to('/homepage')->with('success', 'Logged out successfully.');
     }
 }
