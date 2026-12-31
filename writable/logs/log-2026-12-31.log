@@ -1,0 +1,1038 @@
+DEBUG - 2026-12-31 04:31:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:39:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:39:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:40:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:40:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:40:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:40:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:40:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:40:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:40:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:40:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:40:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:41:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:41:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:41:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:41:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:42:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:42:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:42:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:43:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:45:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 04:50:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 05:59:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 05:59:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 05:59:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 05:59:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 05:59:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:03:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:03:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:04:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:05:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:05:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:17:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:17:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:20:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:24:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 06:24:23 --> ErrorException: Undefined property: CodeIgniter\View\View::$session
+[Method: GET, Route: /]
+in APPPATH\Views\homepage.php on line 194.
+ 1 APPPATH\Views\homepage.php(194): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$session', 'C:\\laragon\\www\\e_commerce\\app\\Views\\homepage.php', 194)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\e_commerce\\app\\Views\\homepage.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('homepage', [], true)
+ 5 APPPATH\Controllers\ProductController.php(26): view('homepage', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 06:26:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 06:26:23 --> ErrorException: Undefined property: CodeIgniter\View\View::$session
+[Method: GET, Route: /]
+in APPPATH\Views\homepage.php on line 194.
+ 1 APPPATH\Views\homepage.php(194): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$session', 'C:\\laragon\\www\\e_commerce\\app\\Views\\homepage.php', 194)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\e_commerce\\app\\Views\\homepage.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('homepage', [], true)
+ 5 APPPATH\Controllers\ProductController.php(26): view('homepage', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 06:26:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 06:26:26 --> ErrorException: Undefined property: CodeIgniter\View\View::$session
+[Method: GET, Route: /]
+in APPPATH\Views\homepage.php on line 194.
+ 1 APPPATH\Views\homepage.php(194): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$session', 'C:\\laragon\\www\\e_commerce\\app\\Views\\homepage.php', 194)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\e_commerce\\app\\Views\\homepage.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('homepage', [], true)
+ 5 APPPATH\Controllers\ProductController.php(26): view('homepage', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 06:27:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 06:27:57 --> ErrorException: Undefined property: CodeIgniter\View\View::$session
+[Method: GET, Route: /]
+in APPPATH\Views\homepage.php on line 194.
+ 1 APPPATH\Views\homepage.php(194): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$session', 'C:\\laragon\\www\\e_commerce\\app\\Views\\homepage.php', 194)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\e_commerce\\app\\Views\\homepage.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('homepage', [], true)
+ 5 APPPATH\Controllers\ProductController.php(26): view('homepage', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 06:32:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 06:32:20 --> ErrorException: Undefined property: CodeIgniter\View\View::$session
+[Method: GET, Route: /]
+in APPPATH\Views\homepage.php on line 194.
+ 1 APPPATH\Views\homepage.php(194): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$session', 'C:\\laragon\\www\\e_commerce\\app\\Views\\homepage.php', 194)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\e_commerce\\app\\Views\\homepage.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('homepage', [], true)
+ 5 APPPATH\Controllers\ProductController.php(26): view('homepage', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 06:32:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 06:32:21 --> ErrorException: Undefined property: CodeIgniter\View\View::$session
+[Method: GET, Route: /]
+in APPPATH\Views\homepage.php on line 194.
+ 1 APPPATH\Views\homepage.php(194): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$session', 'C:\\laragon\\www\\e_commerce\\app\\Views\\homepage.php', 194)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\e_commerce\\app\\Views\\homepage.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('homepage', [], true)
+ 5 APPPATH\Controllers\ProductController.php(26): view('homepage', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 06:32:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 06:32:23 --> ErrorException: Undefined property: CodeIgniter\View\View::$session
+[Method: GET, Route: /]
+in APPPATH\Views\homepage.php on line 194.
+ 1 APPPATH\Views\homepage.php(194): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$session', 'C:\\laragon\\www\\e_commerce\\app\\Views\\homepage.php', 194)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\e_commerce\\app\\Views\\homepage.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('homepage', [], true)
+ 5 APPPATH\Controllers\ProductController.php(26): view('homepage', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 06:33:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 06:33:46 --> Error: Call to undefined method CodeIgniter\View\View::session()
+[Method: GET, Route: /]
+in APPPATH\Views\homepage.php on line 194.
+ 1 SYSTEMPATH\View\View.php(238): include()
+ 2 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 3 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('homepage', [], true)
+ 4 APPPATH\Controllers\ProductController.php(26): view('homepage', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 7 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 06:33:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 06:33:47 --> Error: Call to undefined method CodeIgniter\View\View::session()
+[Method: GET, Route: /]
+in APPPATH\Views\homepage.php on line 194.
+ 1 SYSTEMPATH\View\View.php(238): include()
+ 2 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 3 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('homepage', [], true)
+ 4 APPPATH\Controllers\ProductController.php(26): view('homepage', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 7 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 06:33:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 06:33:48 --> Error: Call to undefined method CodeIgniter\View\View::session()
+[Method: GET, Route: /]
+in APPPATH\Views\homepage.php on line 194.
+ 1 SYSTEMPATH\View\View.php(238): include()
+ 2 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 3 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('homepage', [], true)
+ 4 APPPATH\Controllers\ProductController.php(26): view('homepage', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 7 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 06:34:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 06:34:49 --> Error: Call to undefined method CodeIgniter\View\View::session()
+[Method: GET, Route: /]
+in APPPATH\Views\homepage.php on line 194.
+ 1 SYSTEMPATH\View\View.php(238): include()
+ 2 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 3 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('homepage', [], true)
+ 4 APPPATH\Controllers\ProductController.php(26): view('homepage', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 7 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 06:34:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 06:34:50 --> Error: Call to undefined method CodeIgniter\View\View::session()
+[Method: GET, Route: /]
+in APPPATH\Views\homepage.php on line 194.
+ 1 SYSTEMPATH\View\View.php(238): include()
+ 2 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 3 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('homepage', [], true)
+ 4 APPPATH\Controllers\ProductController.php(26): view('homepage', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 7 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 06:34:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 06:34:51 --> Error: Call to undefined method CodeIgniter\View\View::session()
+[Method: GET, Route: /]
+in APPPATH\Views\homepage.php on line 194.
+ 1 SYSTEMPATH\View\View.php(238): include()
+ 2 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 3 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('homepage', [], true)
+ 4 APPPATH\Controllers\ProductController.php(26): view('homepage', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 7 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 06:39:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:40:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:40:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:40:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:46:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:46:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:47:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:47:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:47:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:47:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:49:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:51:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 06:52:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 07:30:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 07:30:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 07:30:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 07:49:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 07:49:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 07:49:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 07:51:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 07:51:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 07:51:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 07:51:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 07:51:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 07:51:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 07:51:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 07:53:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 07:53:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 07:53:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 08:02:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 08:02:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 08:02:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 08:02:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 08:03:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 08:41:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 08:41:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 08:41:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 08:41:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 08:41:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 08:41:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 08:42:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 08:55:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 08:55:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 08:55:52 --> ErrorException: Undefined variable $wishlistItems
+[Method: GET, Route: homepage]
+in APPPATH\Controllers\ProductController.php on line 29.
+ 1 APPPATH\Controllers\ProductController.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $wishlistItems', 'C:\\laragon\\www\\e_commerce\\app\\Controllers\\ProductController.php', 29)
+ 2 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 08:55:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 08:55:54 --> ErrorException: Undefined variable $wishlistItems
+[Method: GET, Route: homepage]
+in APPPATH\Controllers\ProductController.php on line 29.
+ 1 APPPATH\Controllers\ProductController.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $wishlistItems', 'C:\\laragon\\www\\e_commerce\\app\\Controllers\\ProductController.php', 29)
+ 2 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 08:55:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 08:55:55 --> ErrorException: Undefined variable $wishlistItems
+[Method: GET, Route: homepage]
+in APPPATH\Controllers\ProductController.php on line 29.
+ 1 APPPATH\Controllers\ProductController.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $wishlistItems', 'C:\\laragon\\www\\e_commerce\\app\\Controllers\\ProductController.php', 29)
+ 2 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 09:03:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:03:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:03:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:03:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:03:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:04:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:04:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:04:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:06:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:06:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:06:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:06:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 09:07:01 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "[object HTMLInputElement]"
+[Method: POST, Route: %5Bobject%20HTMLInputElement%5D]
+in SYSTEMPATH\Router\Router.php on line 773.
+ 1 SYSTEMPATH\Router\Router.php(218): CodeIgniter\Router\Router->checkDisallowedChars('[object HTMLInputElement]')
+ 2 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('[object HTMLInputElement]')
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 09:07:06 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "[object HTMLInputElement]"
+[Method: POST, Route: %5Bobject%20HTMLInputElement%5D]
+in SYSTEMPATH\Router\Router.php on line 773.
+ 1 SYSTEMPATH\Router\Router.php(218): CodeIgniter\Router\Router->checkDisallowedChars('[object HTMLInputElement]')
+ 2 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('[object HTMLInputElement]')
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 09:07:10 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "[object HTMLInputElement]"
+[Method: POST, Route: %5Bobject%20HTMLInputElement%5D]
+in SYSTEMPATH\Router\Router.php on line 773.
+ 1 SYSTEMPATH\Router\Router.php(218): CodeIgniter\Router\Router->checkDisallowedChars('[object HTMLInputElement]')
+ 2 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('[object HTMLInputElement]')
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 09:07:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 09:07:17 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "[object HTMLInputElement]"
+[Method: POST, Route: %5Bobject%20HTMLInputElement%5D]
+in SYSTEMPATH\Router\Router.php on line 773.
+ 1 SYSTEMPATH\Router\Router.php(218): CodeIgniter\Router\Router->checkDisallowedChars('[object HTMLInputElement]')
+ 2 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('[object HTMLInputElement]')
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 09:07:46 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "[object HTMLInputElement]"
+[Method: POST, Route: %5Bobject%20HTMLInputElement%5D]
+in SYSTEMPATH\Router\Router.php on line 773.
+ 1 SYSTEMPATH\Router\Router.php(218): CodeIgniter\Router\Router->checkDisallowedChars('[object HTMLInputElement]')
+ 2 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('[object HTMLInputElement]')
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 09:07:51 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "[object HTMLInputElement]"
+[Method: POST, Route: %5Bobject%20HTMLInputElement%5D]
+in SYSTEMPATH\Router\Router.php on line 773.
+ 1 SYSTEMPATH\Router\Router.php(218): CodeIgniter\Router\Router->checkDisallowedChars('[object HTMLInputElement]')
+ 2 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('[object HTMLInputElement]')
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 09:07:57 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "[object HTMLInputElement]"
+[Method: POST, Route: %5Bobject%20HTMLInputElement%5D]
+in SYSTEMPATH\Router\Router.php on line 773.
+ 1 SYSTEMPATH\Router\Router.php(218): CodeIgniter\Router\Router->checkDisallowedChars('[object HTMLInputElement]')
+ 2 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('[object HTMLInputElement]')
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 09:08:02 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "[object HTMLInputElement]"
+[Method: POST, Route: %5Bobject%20HTMLInputElement%5D]
+in SYSTEMPATH\Router\Router.php on line 773.
+ 1 SYSTEMPATH\Router\Router.php(218): CodeIgniter\Router\Router->checkDisallowedChars('[object HTMLInputElement]')
+ 2 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('[object HTMLInputElement]')
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 09:08:10 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "[object HTMLInputElement]"
+[Method: POST, Route: %5Bobject%20HTMLInputElement%5D]
+in SYSTEMPATH\Router\Router.php on line 773.
+ 1 SYSTEMPATH\Router\Router.php(218): CodeIgniter\Router\Router->checkDisallowedChars('[object HTMLInputElement]')
+ 2 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('[object HTMLInputElement]')
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 09:08:16 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "[object HTMLInputElement]"
+[Method: POST, Route: %5Bobject%20HTMLInputElement%5D]
+in SYSTEMPATH\Router\Router.php on line 773.
+ 1 SYSTEMPATH\Router\Router.php(218): CodeIgniter\Router\Router->checkDisallowedChars('[object HTMLInputElement]')
+ 2 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('[object HTMLInputElement]')
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 09:10:03 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "[object HTMLInputElement]"
+[Method: POST, Route: %5Bobject%20HTMLInputElement%5D]
+in SYSTEMPATH\Router\Router.php on line 773.
+ 1 SYSTEMPATH\Router\Router.php(218): CodeIgniter\Router\Router->checkDisallowedChars('[object HTMLInputElement]')
+ 2 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('[object HTMLInputElement]')
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 09:10:08 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "[object HTMLInputElement]"
+[Method: POST, Route: %5Bobject%20HTMLInputElement%5D]
+in SYSTEMPATH\Router\Router.php on line 773.
+ 1 SYSTEMPATH\Router\Router.php(218): CodeIgniter\Router\Router->checkDisallowedChars('[object HTMLInputElement]')
+ 2 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('[object HTMLInputElement]')
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 09:10:15 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "[object HTMLInputElement]"
+[Method: POST, Route: %5Bobject%20HTMLInputElement%5D]
+in SYSTEMPATH\Router\Router.php on line 773.
+ 1 SYSTEMPATH\Router\Router.php(218): CodeIgniter\Router\Router->checkDisallowedChars('[object HTMLInputElement]')
+ 2 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('[object HTMLInputElement]')
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 09:10:23 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "[object HTMLInputElement]"
+[Method: POST, Route: %5Bobject%20HTMLInputElement%5D]
+in SYSTEMPATH\Router\Router.php on line 773.
+ 1 SYSTEMPATH\Router\Router.php(218): CodeIgniter\Router\Router->checkDisallowedChars('[object HTMLInputElement]')
+ 2 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('[object HTMLInputElement]')
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 09:10:35 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "[object HTMLInputElement]"
+[Method: POST, Route: %5Bobject%20HTMLInputElement%5D]
+in SYSTEMPATH\Router\Router.php on line 773.
+ 1 SYSTEMPATH\Router\Router.php(218): CodeIgniter\Router\Router->checkDisallowedChars('[object HTMLInputElement]')
+ 2 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('[object HTMLInputElement]')
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 09:10:44 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "[object HTMLInputElement]"
+[Method: POST, Route: %5Bobject%20HTMLInputElement%5D]
+in SYSTEMPATH\Router\Router.php on line 773.
+ 1 SYSTEMPATH\Router\Router.php(218): CodeIgniter\Router\Router->checkDisallowedChars('[object HTMLInputElement]')
+ 2 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('[object HTMLInputElement]')
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 09:10:50 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "[object HTMLInputElement]"
+[Method: POST, Route: %5Bobject%20HTMLInputElement%5D]
+in SYSTEMPATH\Router\Router.php on line 773.
+ 1 SYSTEMPATH\Router\Router.php(218): CodeIgniter\Router\Router->checkDisallowedChars('[object HTMLInputElement]')
+ 2 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('[object HTMLInputElement]')
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 09:11:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:11:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:11:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:11:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:11:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:11:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:11:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:11:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:11:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:11:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:11:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:12:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:12:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:12:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:12:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:12:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:12:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:12:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:12:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:12:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:12:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:12:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:12:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:12:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:12:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:12:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:12:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:25:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:26:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:26:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:26:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:27:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:27:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:27:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:27:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:27:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:27:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:28:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:28:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:28:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:28:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:28:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:28:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:28:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:28:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:28:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:30:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:30:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:30:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:30:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:30:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:33:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:33:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:33:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:33:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:33:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:33:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:33:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:33:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:33:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:33:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:34:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:34:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:34:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:34:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:34:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:34:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:37:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:37:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:37:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:37:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:37:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:37:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:37:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:37:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:37:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:38:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:38:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:38:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:49:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:49:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:50:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:57:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-31 09:57:44 --> ParseError: syntax error, unexpected token "endif"
+[Method: GET, Route: /]
+in APPPATH\Views\homepage.php on line 268.
+ 1 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('homepage', [], true)
+ 3 APPPATH\Controllers\ProductController.php(30): view('homepage', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 6 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 09:58:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:58:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:58:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:58:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:58:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:58:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:58:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:58:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:59:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:59:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:59:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:59:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:59:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:59:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:59:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 09:59:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:00:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:00:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:00:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:00:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:00:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:00:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:00:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:00:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:00:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:00:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:00:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:00:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:03:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:03:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:03:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:14:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:14:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:18:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:18:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:18:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:18:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:18:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:18:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:23:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:23:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:23:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:23:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-31 10:23:11 --> Unknown column 'user_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('DELETE FROM `products`
+WHERE `user_id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2875): CodeIgniter\Database\BaseConnection->query('DELETE FROM `products`
+WHERE `user_id` = :user_id:', [...], false)
+ 5 SYSTEMPATH\Model.php(444): CodeIgniter\Database\BaseBuilder->delete()
+ 6 SYSTEMPATH\BaseModel.php(1207): CodeIgniter\Model->doDelete(null, false)
+ 7 APPPATH\Controllers\ProductController.php(182): CodeIgniter\BaseModel->delete()
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->addToCart()
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 10:23:12 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'user_id' in 'where clause'
+[Method: POST, Route: cart/add]
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2875): CodeIgniter\Database\BaseConnection->query('DELETE FROM `products`
+WHERE `user_id` = :user_id:', [...], false)
+ 2 SYSTEMPATH\Model.php(444): CodeIgniter\Database\BaseBuilder->delete()
+ 3 SYSTEMPATH\BaseModel.php(1207): CodeIgniter\Model->doDelete(null, false)
+ 4 APPPATH\Controllers\ProductController.php(182): CodeIgniter\BaseModel->delete()
+ 5 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->addToCart()
+ 6 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 7 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 10:23:12 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'user_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 345.
+ 1 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2875): CodeIgniter\Database\BaseConnection->query('DELETE FROM `products`
+WHERE `user_id` = :user_id:', [...], false)
+ 4 SYSTEMPATH\Model.php(444): CodeIgniter\Database\BaseBuilder->delete()
+ 5 SYSTEMPATH\BaseModel.php(1207): CodeIgniter\Model->doDelete(null, false)
+ 6 APPPATH\Controllers\ProductController.php(182): CodeIgniter\BaseModel->delete()
+ 7 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->addToCart()
+ 8 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 9 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 10:23:12 --> [Caused by] mysqli_sql_exception: Unknown column 'user_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('DELETE FROM `products`
+WHERE `user_id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2875): CodeIgniter\Database\BaseConnection->query('DELETE FROM `products`
+WHERE `user_id` = :user_id:', [...], false)
+ 5 SYSTEMPATH\Model.php(444): CodeIgniter\Database\BaseBuilder->delete()
+ 6 SYSTEMPATH\BaseModel.php(1207): CodeIgniter\Model->doDelete(null, false)
+ 7 APPPATH\Controllers\ProductController.php(182): CodeIgniter\BaseModel->delete()
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->addToCart()
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 10:23:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-31 10:23:14 --> Unknown column 'user_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('DELETE FROM `products`
+WHERE `user_id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2875): CodeIgniter\Database\BaseConnection->query('DELETE FROM `products`
+WHERE `user_id` = :user_id:', [...], false)
+ 5 SYSTEMPATH\Model.php(444): CodeIgniter\Database\BaseBuilder->delete()
+ 6 SYSTEMPATH\BaseModel.php(1207): CodeIgniter\Model->doDelete(null, false)
+ 7 APPPATH\Controllers\ProductController.php(182): CodeIgniter\BaseModel->delete()
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->addToCart()
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 10:23:14 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'user_id' in 'where clause'
+[Method: POST, Route: cart/add]
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2875): CodeIgniter\Database\BaseConnection->query('DELETE FROM `products`
+WHERE `user_id` = :user_id:', [...], false)
+ 2 SYSTEMPATH\Model.php(444): CodeIgniter\Database\BaseBuilder->delete()
+ 3 SYSTEMPATH\BaseModel.php(1207): CodeIgniter\Model->doDelete(null, false)
+ 4 APPPATH\Controllers\ProductController.php(182): CodeIgniter\BaseModel->delete()
+ 5 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->addToCart()
+ 6 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 7 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 10:23:14 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'user_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 345.
+ 1 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2875): CodeIgniter\Database\BaseConnection->query('DELETE FROM `products`
+WHERE `user_id` = :user_id:', [...], false)
+ 4 SYSTEMPATH\Model.php(444): CodeIgniter\Database\BaseBuilder->delete()
+ 5 SYSTEMPATH\BaseModel.php(1207): CodeIgniter\Model->doDelete(null, false)
+ 6 APPPATH\Controllers\ProductController.php(182): CodeIgniter\BaseModel->delete()
+ 7 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->addToCart()
+ 8 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 9 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 10:23:14 --> [Caused by] mysqli_sql_exception: Unknown column 'user_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('DELETE FROM `products`
+WHERE `user_id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2875): CodeIgniter\Database\BaseConnection->query('DELETE FROM `products`
+WHERE `user_id` = :user_id:', [...], false)
+ 5 SYSTEMPATH\Model.php(444): CodeIgniter\Database\BaseBuilder->delete()
+ 6 SYSTEMPATH\BaseModel.php(1207): CodeIgniter\Model->doDelete(null, false)
+ 7 APPPATH\Controllers\ProductController.php(182): CodeIgniter\BaseModel->delete()
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->addToCart()
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 10:23:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-31 10:23:19 --> Unknown column 'user_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('DELETE FROM `products`
+WHERE `user_id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2875): CodeIgniter\Database\BaseConnection->query('DELETE FROM `products`
+WHERE `user_id` = :user_id:', [...], false)
+ 5 SYSTEMPATH\Model.php(444): CodeIgniter\Database\BaseBuilder->delete()
+ 6 SYSTEMPATH\BaseModel.php(1207): CodeIgniter\Model->doDelete(null, false)
+ 7 APPPATH\Controllers\ProductController.php(182): CodeIgniter\BaseModel->delete()
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->addToCart()
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 10:23:19 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'user_id' in 'where clause'
+[Method: POST, Route: cart/add]
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2875): CodeIgniter\Database\BaseConnection->query('DELETE FROM `products`
+WHERE `user_id` = :user_id:', [...], false)
+ 2 SYSTEMPATH\Model.php(444): CodeIgniter\Database\BaseBuilder->delete()
+ 3 SYSTEMPATH\BaseModel.php(1207): CodeIgniter\Model->doDelete(null, false)
+ 4 APPPATH\Controllers\ProductController.php(182): CodeIgniter\BaseModel->delete()
+ 5 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->addToCart()
+ 6 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 7 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 10:23:19 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'user_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 345.
+ 1 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2875): CodeIgniter\Database\BaseConnection->query('DELETE FROM `products`
+WHERE `user_id` = :user_id:', [...], false)
+ 4 SYSTEMPATH\Model.php(444): CodeIgniter\Database\BaseBuilder->delete()
+ 5 SYSTEMPATH\BaseModel.php(1207): CodeIgniter\Model->doDelete(null, false)
+ 6 APPPATH\Controllers\ProductController.php(182): CodeIgniter\BaseModel->delete()
+ 7 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->addToCart()
+ 8 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 9 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+CRITICAL - 2026-12-31 10:23:19 --> [Caused by] mysqli_sql_exception: Unknown column 'user_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('DELETE FROM `products`
+WHERE `user_id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `products`
+WHERE `user_id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2875): CodeIgniter\Database\BaseConnection->query('DELETE FROM `products`
+WHERE `user_id` = :user_id:', [...], false)
+ 5 SYSTEMPATH\Model.php(444): CodeIgniter\Database\BaseBuilder->delete()
+ 6 SYSTEMPATH\BaseModel.php(1207): CodeIgniter\Model->doDelete(null, false)
+ 7 APPPATH\Controllers\ProductController.php(182): CodeIgniter\BaseModel->delete()
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\ProductController->addToCart()
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\e_commerce\\public\\index.php')
+DEBUG - 2026-12-31 10:28:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:28:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:28:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:28:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:28:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:29:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:31:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:31:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:31:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:31:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:31:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:31:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:31:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:31:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:32:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:32:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:33:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:33:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:33:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 10:33:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:10:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:10:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:11:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:11:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:11:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:11:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:11:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:11:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:11:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:11:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:11:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:11:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:12:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:12:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:12:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:13:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:13:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:13:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:15:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 11:32:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:02:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:03:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:03:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:03:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:03:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:03:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:04:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:04:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:04:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:05:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:05:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:06:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:06:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:08:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:10:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:11:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:11:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:11:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:11:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:11:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:11:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:12:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-31 12:13:38 --> Duplicate entry '1' for key 'products.PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('INSERT INTO `products` (`id`, `price`, `product_description`, `product_image`, `product_name`)
+VALUES (1,4999,\'Experience crystal-clear sound with active noise cancellation and 30-hour battery life.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ21GJx3SMynkcgDIdUhYTAYQC4t9eZ-X_LPj4mEovHMw&s=10\',\'Wireless Noise-Canceling Headphones\'), (2,899,\'Foldable ergonomic riser with 6 height angles and ventilated open-back cooling for 10 to 15.6-inch laptops.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSRx6E_gwKTBzqFZeX9zjIrA2CTDnw2s_ZGFhXhXwYhw&s=10\',\'Adjustable Aluminum Laptop Stand\'), (3,3299,\'Crisp 60fps video camera with built-in dual noise-reducing microphones, auto light correction, and privacy shutter.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKeY428AeCGVXmsg_xihkxMpvj_TrQOCMU46ALhv1lAg&s=10\',\'1080p Full HD Streaming Webcam\'), (4,2499,\'Ultra-compact IP67 waterproof and dustproof speaker delivering punchy bass and 5 hours of playtime.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvi6qjFBoJ7buFNUMJJzO1XhDXhlpc1IbIQ--K_8zIxg&s=10\',\'Waterproof Portable Bluetooth Speaker\'), (5,5440,\'57-degree vertical handshake design with quiet clicks, adjustable 4000 DPI, and dual Bluetooth/USB connectivity.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMELg0q6-ON10t4kUuVdyagqC4vI-VjZq_4NjM6xqG_w&s=10\',\'Vertical Ergonomic Wireless Mouse\'), (6,1799,\'High-capacity portable charger with 22.5W dual USB-C and USB-A output ports and LED battery display.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNzK1kCKh81F5Az9UgBX3nZbVXWPJGw2jzjzIul0U1A&s=10\',\'20000mAh Fast Charging Power Bank\'), (7,2499,\'Track your heart rate, daily steps, and sleep cycles with a water-resistant AMOLED display.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLLVRIN_BkB3C0dQWngoWUyvk_mqpCf0i0pLJc3nnRHQ&s=10\',\'Smart Fitness Watch\'), (8,8499,\'Ultra-fast USB 3.2 Gen 2 solid-state drive offering up to 1050MB/s read speeds in a shock-resistant metal body.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKHOqPT9iAxXNfqEP4z9-Hea6pxNa66gksN9clO73LnQ&s=10\',\'1TB Portable External SSD\'), (9,1499,\'Aluminum adapter featuring 4K HDMI output, 100W Power Delivery charging, SD/TF card readers, and 3 USB 3.0 ports.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-qyXn6kE7kGZG_M2Botg1US1Hbku6sYGNVopO-wppZA&s=10\',\'7-in-1 USB-C Multiport Hub\'), (10,3299,\'Tactile blue switches with customizable RGB backlighting and a durable aluminum frame.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb6HQnwyso1VlJwxKwyJzpmDYbkayp3TabeQccaUGg7A&s=10\',\'Mechanical Gaming Keyboard\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `products` (`id`, `price`, `product_description`, `product_image`, `product_name`)
+VALUES (1,4999,\'Experience crystal-clear sound with active noise cancellation and 30-hour battery life.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ21GJx3SMynkcgDIdUhYTAYQC4t9eZ-X_LPj4mEovHMw&s=10\',\'Wireless Noise-Canceling Headphones\'), (2,899,\'Foldable ergonomic riser with 6 height angles and ventilated open-back cooling for 10 to 15.6-inch laptops.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSRx6E_gwKTBzqFZeX9zjIrA2CTDnw2s_ZGFhXhXwYhw&s=10\',\'Adjustable Aluminum Laptop Stand\'), (3,3299,\'Crisp 60fps video camera with built-in dual noise-reducing microphones, auto light correction, and privacy shutter.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKeY428AeCGVXmsg_xihkxMpvj_TrQOCMU46ALhv1lAg&s=10\',\'1080p Full HD Streaming Webcam\'), (4,2499,\'Ultra-compact IP67 waterproof and dustproof speaker delivering punchy bass and 5 hours of playtime.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvi6qjFBoJ7buFNUMJJzO1XhDXhlpc1IbIQ--K_8zIxg&s=10\',\'Waterproof Portable Bluetooth Speaker\'), (5,5440,\'57-degree vertical handshake design with quiet clicks, adjustable 4000 DPI, and dual Bluetooth/USB connectivity.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMELg0q6-ON10t4kUuVdyagqC4vI-VjZq_4NjM6xqG_w&s=10\',\'Vertical Ergonomic Wireless Mouse\'), (6,1799,\'High-capacity portable charger with 22.5W dual USB-C and USB-A output ports and LED battery display.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNzK1kCKh81F5Az9UgBX3nZbVXWPJGw2jzjzIul0U1A&s=10\',\'20000mAh Fast Charging Power Bank\'), (7,2499,\'Track your heart rate, daily steps, and sleep cycles with a water-resistant AMOLED display.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLLVRIN_BkB3C0dQWngoWUyvk_mqpCf0i0pLJc3nnRHQ&s=10\',\'Smart Fitness Watch\'), (8,8499,\'Ultra-fast USB 3.2 Gen 2 solid-state drive offering up to 1050MB/s read speeds in a shock-resistant metal body.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKHOqPT9iAxXNfqEP4z9-Hea6pxNa66gksN9clO73LnQ&s=10\',\'1TB Portable External SSD\'), (9,1499,\'Aluminum adapter featuring 4K HDMI output, 100W Power Delivery charging, SD/TF card readers, and 3 USB 3.0 ports.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-qyXn6kE7kGZG_M2Botg1US1Hbku6sYGNVopO-wppZA&s=10\',\'7-in-1 USB-C Multiport Hub\'), (10,3299,\'Tactile blue switches with customizable RGB backlighting and a durable aluminum frame.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb6HQnwyso1VlJwxKwyJzpmDYbkayp3TabeQccaUGg7A&s=10\',\'Mechanical Gaming Keyboard\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `products` (`id`, `price`, `product_description`, `product_image`, `product_name`)
+VALUES (1,4999,\'Experience crystal-clear sound with active noise cancellation and 30-hour battery life.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ21GJx3SMynkcgDIdUhYTAYQC4t9eZ-X_LPj4mEovHMw&s=10\',\'Wireless Noise-Canceling Headphones\'), (2,899,\'Foldable ergonomic riser with 6 height angles and ventilated open-back cooling for 10 to 15.6-inch laptops.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSRx6E_gwKTBzqFZeX9zjIrA2CTDnw2s_ZGFhXhXwYhw&s=10\',\'Adjustable Aluminum Laptop Stand\'), (3,3299,\'Crisp 60fps video camera with built-in dual noise-reducing microphones, auto light correction, and privacy shutter.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKeY428AeCGVXmsg_xihkxMpvj_TrQOCMU46ALhv1lAg&s=10\',\'1080p Full HD Streaming Webcam\'), (4,2499,\'Ultra-compact IP67 waterproof and dustproof speaker delivering punchy bass and 5 hours of playtime.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvi6qjFBoJ7buFNUMJJzO1XhDXhlpc1IbIQ--K_8zIxg&s=10\',\'Waterproof Portable Bluetooth Speaker\'), (5,5440,\'57-degree vertical handshake design with quiet clicks, adjustable 4000 DPI, and dual Bluetooth/USB connectivity.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMELg0q6-ON10t4kUuVdyagqC4vI-VjZq_4NjM6xqG_w&s=10\',\'Vertical Ergonomic Wireless Mouse\'), (6,1799,\'High-capacity portable charger with 22.5W dual USB-C and USB-A output ports and LED battery display.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNzK1kCKh81F5Az9UgBX3nZbVXWPJGw2jzjzIul0U1A&s=10\',\'20000mAh Fast Charging Power Bank\'), (7,2499,\'Track your heart rate, daily steps, and sleep cycles with a water-resistant AMOLED display.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLLVRIN_BkB3C0dQWngoWUyvk_mqpCf0i0pLJc3nnRHQ&s=10\',\'Smart Fitness Watch\'), (8,8499,\'Ultra-fast USB 3.2 Gen 2 solid-state drive offering up to 1050MB/s read speeds in a shock-resistant metal body.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKHOqPT9iAxXNfqEP4z9-Hea6pxNa66gksN9clO73LnQ&s=10\',\'1TB Portable External SSD\'), (9,1499,\'Aluminum adapter featuring 4K HDMI output, 100W Power Delivery charging, SD/TF card readers, and 3 USB 3.0 ports.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-qyXn6kE7kGZG_M2Botg1US1Hbku6sYGNVopO-wppZA&s=10\',\'7-in-1 USB-C Multiport Hub\'), (10,3299,\'Tactile blue switches with customizable RGB backlighting and a durable aluminum frame.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb6HQnwyso1VlJwxKwyJzpmDYbkayp3TabeQccaUGg7A&s=10\',\'Mechanical Gaming Keyboard\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1853): CodeIgniter\Database\BaseConnection->query('INSERT INTO `products` (`id`, `price`, `product_description`, `product_image`, `product_name`)
+VALUES (1,4999,\'Experience crystal-clear sound with active noise cancellation and 30-hour battery life.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ21GJx3SMynkcgDIdUhYTAYQC4t9eZ-X_LPj4mEovHMw&s=10\',\'Wireless Noise-Canceling Headphones\'), (2,899,\'Foldable ergonomic riser with 6 height angles and ventilated open-back cooling for 10 to 15.6-inch laptops.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSRx6E_gwKTBzqFZeX9zjIrA2CTDnw2s_ZGFhXhXwYhw&s=10\',\'Adjustable Aluminum Laptop Stand\'), (3,3299,\'Crisp 60fps video camera with built-in dual noise-reducing microphones, auto light correction, and privacy shutter.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKeY428AeCGVXmsg_xihkxMpvj_TrQOCMU46ALhv1lAg&s=10\',\'1080p Full HD Streaming Webcam\'), (4,2499,\'Ultra-compact IP67 waterproof and dustproof speaker delivering punchy bass and 5 hours of playtime.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvi6qjFBoJ7buFNUMJJzO1XhDXhlpc1IbIQ--K_8zIxg&s=10\',\'Waterproof Portable Bluetooth Speaker\'), (5,5440,\'57-degree vertical handshake design with quiet clicks, adjustable 4000 DPI, and dual Bluetooth/USB connectivity.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMELg0q6-ON10t4kUuVdyagqC4vI-VjZq_4NjM6xqG_w&s=10\',\'Vertical Ergonomic Wireless Mouse\'), (6,1799,\'High-capacity portable charger with 22.5W dual USB-C and USB-A output ports and LED battery display.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNzK1kCKh81F5Az9UgBX3nZbVXWPJGw2jzjzIul0U1A&s=10\',\'20000mAh Fast Charging Power Bank\'), (7,2499,\'Track your heart rate, daily steps, and sleep cycles with a water-resistant AMOLED display.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLLVRIN_BkB3C0dQWngoWUyvk_mqpCf0i0pLJc3nnRHQ&s=10\',\'Smart Fitness Watch\'), (8,8499,\'Ultra-fast USB 3.2 Gen 2 solid-state drive offering up to 1050MB/s read speeds in a shock-resistant metal body.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKHOqPT9iAxXNfqEP4z9-Hea6pxNa66gksN9clO73LnQ&s=10\',\'1TB Portable External SSD\'), (9,1499,\'Aluminum adapter featuring 4K HDMI output, 100W Power Delivery charging, SD/TF card readers, and 3 USB 3.0 ports.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-qyXn6kE7kGZG_M2Botg1US1Hbku6sYGNVopO-wppZA&s=10\',\'7-in-1 USB-C Multiport Hub\'), (10,3299,\'Tactile blue switches with customizable RGB backlighting and a durable aluminum frame.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb6HQnwyso1VlJwxKwyJzpmDYbkayp3TabeQccaUGg7A&s=10\',\'Mechanical Gaming Keyboard\')', null, false)
+ 5 SYSTEMPATH\Database\BaseBuilder.php(2248): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+ 6 APPPATH\Database\Seeds\ProductSeeder.php(86): CodeIgniter\Database\BaseBuilder->insertBatch([...])
+ 7 SYSTEMPATH\Database\Seeder.php(155): App\Database\Seeds\ProductSeeder->run()
+ 8 SYSTEMPATH\Commands\Database\Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\ProductSeeder')
+ 9 SYSTEMPATH\CLI\Commands.php(72): CodeIgniter\Commands\Database\Seed->run([])
+10 SYSTEMPATH\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('db:seed', [...])
+11 SYSTEMPATH\Boot.php(461): CodeIgniter\CLI\Console->run()
+12 SYSTEMPATH\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+13 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+DEBUG - 2026-12-31 12:15:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:18:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:18:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:18:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:18:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:18:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:18:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:18:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:18:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:18:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:18:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:21:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:21:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:21:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:21:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-31 12:21:41 --> Duplicate entry '1' for key 'products.PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('INSERT INTO `products` (`id`, `price`, `product_description`, `product_image`, `product_name`)
+VALUES (1,4999,\'Experience crystal-clear sound with active noise cancellation and 30-hour battery life.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ21GJx3SMynkcgDIdUhYTAYQC4t9eZ-X_LPj4mEovHMw&s=10\',\'Wireless Noise-Canceling Headphones\'), (2,899,\'Foldable ergonomic riser with 6 height angles and ventilated open-back cooling for 10 to 15.6-inch laptops.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSRx6E_gwKTBzqFZeX9zjIrA2CTDnw2s_ZGFhXhXwYhw&s=10\',\'Adjustable Aluminum Laptop Stand\'), (3,3299,\'Crisp 60fps video camera with built-in dual noise-reducing microphones, auto light correction, and privacy shutter.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKeY428AeCGVXmsg_xihkxMpvj_TrQOCMU46ALhv1lAg&s=10\',\'1080p Full HD Streaming Webcam\'), (4,2499,\'Ultra-compact IP67 waterproof and dustproof speaker delivering punchy bass and 5 hours of playtime.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvi6qjFBoJ7buFNUMJJzO1XhDXhlpc1IbIQ--K_8zIxg&s=10\',\'Waterproof Portable Bluetooth Speaker\'), (5,5440,\'57-degree vertical handshake design with quiet clicks, adjustable 4000 DPI, and dual Bluetooth/USB connectivity.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMELg0q6-ON10t4kUuVdyagqC4vI-VjZq_4NjM6xqG_w&s=10\',\'Vertical Ergonomic Wireless Mouse\'), (6,1799,\'High-capacity portable charger with 22.5W dual USB-C and USB-A output ports and LED battery display.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNzK1kCKh81F5Az9UgBX3nZbVXWPJGw2jzjzIul0U1A&s=10\',\'20000mAh Fast Charging Power Bank\'), (7,2499,\'Track your heart rate, daily steps, and sleep cycles with a water-resistant AMOLED display.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLLVRIN_BkB3C0dQWngoWUyvk_mqpCf0i0pLJc3nnRHQ&s=10\',\'Smart Fitness Watch\'), (8,8499,\'Ultra-fast USB 3.2 Gen 2 solid-state drive offering up to 1050MB/s read speeds in a shock-resistant metal body.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKHOqPT9iAxXNfqEP4z9-Hea6pxNa66gksN9clO73LnQ&s=10\',\'1TB Portable External SSD\'), (9,1499,\'Aluminum adapter featuring 4K HDMI output, 100W Power Delivery charging, SD/TF card readers, and 3 USB 3.0 ports.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-qyXn6kE7kGZG_M2Botg1US1Hbku6sYGNVopO-wppZA&s=10\',\'7-in-1 USB-C Multiport Hub\'), (10,3299,\'Tactile blue switches with customizable RGB backlighting and a durable aluminum frame.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb6HQnwyso1VlJwxKwyJzpmDYbkayp3TabeQccaUGg7A&s=10\',\'Mechanical Gaming Keyboard\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `products` (`id`, `price`, `product_description`, `product_image`, `product_name`)
+VALUES (1,4999,\'Experience crystal-clear sound with active noise cancellation and 30-hour battery life.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ21GJx3SMynkcgDIdUhYTAYQC4t9eZ-X_LPj4mEovHMw&s=10\',\'Wireless Noise-Canceling Headphones\'), (2,899,\'Foldable ergonomic riser with 6 height angles and ventilated open-back cooling for 10 to 15.6-inch laptops.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSRx6E_gwKTBzqFZeX9zjIrA2CTDnw2s_ZGFhXhXwYhw&s=10\',\'Adjustable Aluminum Laptop Stand\'), (3,3299,\'Crisp 60fps video camera with built-in dual noise-reducing microphones, auto light correction, and privacy shutter.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKeY428AeCGVXmsg_xihkxMpvj_TrQOCMU46ALhv1lAg&s=10\',\'1080p Full HD Streaming Webcam\'), (4,2499,\'Ultra-compact IP67 waterproof and dustproof speaker delivering punchy bass and 5 hours of playtime.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvi6qjFBoJ7buFNUMJJzO1XhDXhlpc1IbIQ--K_8zIxg&s=10\',\'Waterproof Portable Bluetooth Speaker\'), (5,5440,\'57-degree vertical handshake design with quiet clicks, adjustable 4000 DPI, and dual Bluetooth/USB connectivity.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMELg0q6-ON10t4kUuVdyagqC4vI-VjZq_4NjM6xqG_w&s=10\',\'Vertical Ergonomic Wireless Mouse\'), (6,1799,\'High-capacity portable charger with 22.5W dual USB-C and USB-A output ports and LED battery display.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNzK1kCKh81F5Az9UgBX3nZbVXWPJGw2jzjzIul0U1A&s=10\',\'20000mAh Fast Charging Power Bank\'), (7,2499,\'Track your heart rate, daily steps, and sleep cycles with a water-resistant AMOLED display.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLLVRIN_BkB3C0dQWngoWUyvk_mqpCf0i0pLJc3nnRHQ&s=10\',\'Smart Fitness Watch\'), (8,8499,\'Ultra-fast USB 3.2 Gen 2 solid-state drive offering up to 1050MB/s read speeds in a shock-resistant metal body.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKHOqPT9iAxXNfqEP4z9-Hea6pxNa66gksN9clO73LnQ&s=10\',\'1TB Portable External SSD\'), (9,1499,\'Aluminum adapter featuring 4K HDMI output, 100W Power Delivery charging, SD/TF card readers, and 3 USB 3.0 ports.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-qyXn6kE7kGZG_M2Botg1US1Hbku6sYGNVopO-wppZA&s=10\',\'7-in-1 USB-C Multiport Hub\'), (10,3299,\'Tactile blue switches with customizable RGB backlighting and a durable aluminum frame.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb6HQnwyso1VlJwxKwyJzpmDYbkayp3TabeQccaUGg7A&s=10\',\'Mechanical Gaming Keyboard\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `products` (`id`, `price`, `product_description`, `product_image`, `product_name`)
+VALUES (1,4999,\'Experience crystal-clear sound with active noise cancellation and 30-hour battery life.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ21GJx3SMynkcgDIdUhYTAYQC4t9eZ-X_LPj4mEovHMw&s=10\',\'Wireless Noise-Canceling Headphones\'), (2,899,\'Foldable ergonomic riser with 6 height angles and ventilated open-back cooling for 10 to 15.6-inch laptops.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSRx6E_gwKTBzqFZeX9zjIrA2CTDnw2s_ZGFhXhXwYhw&s=10\',\'Adjustable Aluminum Laptop Stand\'), (3,3299,\'Crisp 60fps video camera with built-in dual noise-reducing microphones, auto light correction, and privacy shutter.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKeY428AeCGVXmsg_xihkxMpvj_TrQOCMU46ALhv1lAg&s=10\',\'1080p Full HD Streaming Webcam\'), (4,2499,\'Ultra-compact IP67 waterproof and dustproof speaker delivering punchy bass and 5 hours of playtime.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvi6qjFBoJ7buFNUMJJzO1XhDXhlpc1IbIQ--K_8zIxg&s=10\',\'Waterproof Portable Bluetooth Speaker\'), (5,5440,\'57-degree vertical handshake design with quiet clicks, adjustable 4000 DPI, and dual Bluetooth/USB connectivity.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMELg0q6-ON10t4kUuVdyagqC4vI-VjZq_4NjM6xqG_w&s=10\',\'Vertical Ergonomic Wireless Mouse\'), (6,1799,\'High-capacity portable charger with 22.5W dual USB-C and USB-A output ports and LED battery display.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNzK1kCKh81F5Az9UgBX3nZbVXWPJGw2jzjzIul0U1A&s=10\',\'20000mAh Fast Charging Power Bank\'), (7,2499,\'Track your heart rate, daily steps, and sleep cycles with a water-resistant AMOLED display.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLLVRIN_BkB3C0dQWngoWUyvk_mqpCf0i0pLJc3nnRHQ&s=10\',\'Smart Fitness Watch\'), (8,8499,\'Ultra-fast USB 3.2 Gen 2 solid-state drive offering up to 1050MB/s read speeds in a shock-resistant metal body.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKHOqPT9iAxXNfqEP4z9-Hea6pxNa66gksN9clO73LnQ&s=10\',\'1TB Portable External SSD\'), (9,1499,\'Aluminum adapter featuring 4K HDMI output, 100W Power Delivery charging, SD/TF card readers, and 3 USB 3.0 ports.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-qyXn6kE7kGZG_M2Botg1US1Hbku6sYGNVopO-wppZA&s=10\',\'7-in-1 USB-C Multiport Hub\'), (10,3299,\'Tactile blue switches with customizable RGB backlighting and a durable aluminum frame.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb6HQnwyso1VlJwxKwyJzpmDYbkayp3TabeQccaUGg7A&s=10\',\'Mechanical Gaming Keyboard\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1853): CodeIgniter\Database\BaseConnection->query('INSERT INTO `products` (`id`, `price`, `product_description`, `product_image`, `product_name`)
+VALUES (1,4999,\'Experience crystal-clear sound with active noise cancellation and 30-hour battery life.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ21GJx3SMynkcgDIdUhYTAYQC4t9eZ-X_LPj4mEovHMw&s=10\',\'Wireless Noise-Canceling Headphones\'), (2,899,\'Foldable ergonomic riser with 6 height angles and ventilated open-back cooling for 10 to 15.6-inch laptops.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSRx6E_gwKTBzqFZeX9zjIrA2CTDnw2s_ZGFhXhXwYhw&s=10\',\'Adjustable Aluminum Laptop Stand\'), (3,3299,\'Crisp 60fps video camera with built-in dual noise-reducing microphones, auto light correction, and privacy shutter.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKeY428AeCGVXmsg_xihkxMpvj_TrQOCMU46ALhv1lAg&s=10\',\'1080p Full HD Streaming Webcam\'), (4,2499,\'Ultra-compact IP67 waterproof and dustproof speaker delivering punchy bass and 5 hours of playtime.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvi6qjFBoJ7buFNUMJJzO1XhDXhlpc1IbIQ--K_8zIxg&s=10\',\'Waterproof Portable Bluetooth Speaker\'), (5,5440,\'57-degree vertical handshake design with quiet clicks, adjustable 4000 DPI, and dual Bluetooth/USB connectivity.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMELg0q6-ON10t4kUuVdyagqC4vI-VjZq_4NjM6xqG_w&s=10\',\'Vertical Ergonomic Wireless Mouse\'), (6,1799,\'High-capacity portable charger with 22.5W dual USB-C and USB-A output ports and LED battery display.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNzK1kCKh81F5Az9UgBX3nZbVXWPJGw2jzjzIul0U1A&s=10\',\'20000mAh Fast Charging Power Bank\'), (7,2499,\'Track your heart rate, daily steps, and sleep cycles with a water-resistant AMOLED display.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLLVRIN_BkB3C0dQWngoWUyvk_mqpCf0i0pLJc3nnRHQ&s=10\',\'Smart Fitness Watch\'), (8,8499,\'Ultra-fast USB 3.2 Gen 2 solid-state drive offering up to 1050MB/s read speeds in a shock-resistant metal body.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKHOqPT9iAxXNfqEP4z9-Hea6pxNa66gksN9clO73LnQ&s=10\',\'1TB Portable External SSD\'), (9,1499,\'Aluminum adapter featuring 4K HDMI output, 100W Power Delivery charging, SD/TF card readers, and 3 USB 3.0 ports.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-qyXn6kE7kGZG_M2Botg1US1Hbku6sYGNVopO-wppZA&s=10\',\'7-in-1 USB-C Multiport Hub\'), (10,3299,\'Tactile blue switches with customizable RGB backlighting and a durable aluminum frame.\',\'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb6HQnwyso1VlJwxKwyJzpmDYbkayp3TabeQccaUGg7A&s=10\',\'Mechanical Gaming Keyboard\')', null, false)
+ 5 SYSTEMPATH\Database\BaseBuilder.php(2248): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+ 6 APPPATH\Database\Seeds\ProductSeeder.php(86): CodeIgniter\Database\BaseBuilder->insertBatch([...])
+ 7 SYSTEMPATH\Database\Seeder.php(155): App\Database\Seeds\ProductSeeder->run()
+ 8 SYSTEMPATH\Commands\Database\Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\ProductSeeder')
+ 9 SYSTEMPATH\CLI\Commands.php(72): CodeIgniter\Commands\Database\Seed->run([])
+10 SYSTEMPATH\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('db:seed', [...])
+11 SYSTEMPATH\Boot.php(461): CodeIgniter\CLI\Console->run()
+12 SYSTEMPATH\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+13 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+DEBUG - 2026-12-31 12:21:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:22:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:22:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:22:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:23:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:23:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:23:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:27:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:27:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:27:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:27:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:27:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:34:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:34:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:34:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:34:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:34:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:34:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:34:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:42:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:42:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:42:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:42:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:42:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:42:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:42:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:42:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:42:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:42:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:42:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:42:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:42:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:42:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:42:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 12:42:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 13:12:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 13:12:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 13:12:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 13:12:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 13:12:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 13:12:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 13:23:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 13:23:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 13:23:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 13:23:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 13:36:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 13:36:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-31 13:43:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

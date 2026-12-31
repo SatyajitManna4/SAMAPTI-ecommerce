@@ -18,3 +18,7 @@ $routes->post('cart/add', 'ProductController::addToCart');
 $routes->post('cart/update', 'ProductController::updateCart');
 $routes->post('cart/remove', 'ProductController::removeCart');
 $routes->post('cart/order', 'ProductController::placeOrder');
+
+$routes->get('wishlist', 'ProductController::viewWishlist');
+$routes->post('wishlist/add', 'ProductController::addToWishlist');
+$routes->post('wishlist/remove', 'ProductController::removeWishlist');

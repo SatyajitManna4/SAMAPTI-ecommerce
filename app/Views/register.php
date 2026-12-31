@@ -156,7 +156,7 @@
       </div>
     <?php endif; ?>
 
-    <form action="<?= base_url('/register') ?>" method="POST">
+    <form action="<?= base_url('/register') ?>" method="POST" data-ajax>
       <?= csrf_field() ?>
 
       <div class="form-group">
@@ -189,5 +189,6 @@
     </div>
   </div>
 
+<script src="<?= base_url('js/ajax.js') ?>"></script>
 </body>
 </html>

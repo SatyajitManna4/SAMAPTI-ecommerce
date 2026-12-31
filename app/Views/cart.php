@@ -156,6 +156,12 @@
             margin-bottom: 16px;
             font-size: 0.95rem;
         }
+        .delivery {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 16px;
+            font-size: 0.95rem;
+        }
         .total-row {
             display: flex;
             justify-content: space-between;
@@ -239,21 +245,21 @@
 
                                     <div class="d-flex align-items-center gap-4 mt-3">
                                         <div class="d-flex align-items-center">
-                                            <form action="<?= base_url('cart/update') ?>" method="POST" class="d-inline">
+                                            <form action="<?= base_url('cart/update') ?>" method="POST" class="d-inline" data-ajax data-ajax-reload="true">
                                                 <?= csrf_field() ?>
                                                 <input type="hidden" name="id" value="<?= esc($item['id'] ?? $id) ?>">
                                                 <input type="hidden" name="action" value="decrease">
                                                 <button type="submit" class="qty-btn">-</button>
                                             </form>
                                             <span class="qty-box"><?= esc($qty) ?></span>
-                                            <form action="<?= base_url('cart/update') ?>" method="POST" class="d-inline">
+                                            <form action="<?= base_url('cart/update') ?>" method="POST" class="d-inline" data-ajax data-ajax-reload="true">
                                                 <?= csrf_field() ?>
                                                 <input type="hidden" name="id" value="<?= esc($item['id'] ?? $id) ?>">
                                                 <input type="hidden" name="action" value="increase">
                                                 <button type="submit" class="qty-btn">+</button>
                                             </form>
                                         </div>
-                                        <form action="<?= base_url('cart/remove') ?>" method="POST" class="d-inline">
+                                        <form action="<?= base_url('cart/remove') ?>" method="POST" class="d-inline" data-ajax data-ajax-reload="true">
                                             <?= csrf_field() ?>
                                             <input type="hidden" name="id" value="<?= esc($item['id'] ?? $id) ?>">
                                             <button type="submit" class="remove-btn">Remove</button>
@@ -263,7 +269,7 @@
                             </div>
                         <?php endforeach; ?>
                         <div class="place-order-bar">
-                            <form action="<?= base_url('cart/order') ?>" method="POST">
+                            <form action="<?= base_url('cart/order') ?>" method="POST" data-ajax>
                                 <?= csrf_field() ?>
                                 <button type="submit" class="btn place-order-btn">Place Order</button>
                             </form>
@@ -296,6 +302,10 @@
                                 </span>
                                 <span>₹0</span>
                             </div>
+                            <div class="delivery">
+                                <span>Delivery Charge</span>
+                                <span>Free</span>
+                            </div>
                             <hr>
                             <div class="price-row">
                                 <span> Total Amount </span>
@@ -307,6 +317,7 @@
             <?php endif; ?>
         </div>
     </div>
+<script src="<?= base_url('js/ajax.js') ?>"></script>
 </body>
 </html>  
   
