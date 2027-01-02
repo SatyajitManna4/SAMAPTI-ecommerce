@@ -16,6 +16,9 @@ class AuthController extends BaseController
 
     public function loginview()
     {
+        $this->response
+            ->setHeader('Cache-Control','no-store,no-cache,must-revalidate,max-age=0');
+        
         return view('login');
     }
 
@@ -82,6 +85,12 @@ class AuthController extends BaseController
 
                 if (! $db->transStatus()) {
                     $db->transRollback();
+                    if ($this->request->isAJAX()) {
+                        return $this->response->setStatusCode(500)->setJSON([
+                            'success' => false,
+                            'message' => 'Unable to save your cart. Please try again.',
+                        ]);
+                    }
                     return redirect()->to(base_url('cart'))->with('error', 'Unable to save your cart. Please try again.');
                 }
 
@@ -89,7 +98,22 @@ class AuthController extends BaseController
                 session()->remove('cart');
             }
 
+            if ($this->request->isAJAX()) {
+                return $this->response->setJSON([
+                    'success' => true,
+                    'message' => 'Signed in successfully.',
+                    'redirect' => $hasGuestCart ? base_url('cart') : base_url('homepage'),
+                ]);
+            }
+
             return redirect()->to($hasGuestCart ? base_url('cart') : base_url('homepage'));
+        }
+
+        if ($this->request->isAJAX()) {
+            return $this->response->setStatusCode(401)->setJSON([
+                'success' => false,
+                'message' => 'Invalid email or password.',
+            ]);
         }
 
         return redirect()->back()->withInput()->with('error', 'Invalid email or password.');
@@ -110,6 +134,13 @@ class AuthController extends BaseController
         ];
 
         if (! $this->validate($rules)) {
+            if ($this->request->isAJAX()) {
+                return $this->response->setStatusCode(422)->setJSON([
+                    'success' => false,
+                    'message' => 'Please correct the highlighted fields.',
+                    'errors' => $this->validator->getErrors(),
+                ]);
+            }
             return redirect()->back()->withInput()->with('errors', $this->validator->getErrors());
         }
 
@@ -122,7 +153,22 @@ class AuthController extends BaseController
         ]);
 
         if (! $inserted) {
+            if ($this->request->isAJAX()) {
+                return $this->response->setStatusCode(422)->setJSON([
+                    'success' => false,
+                    'message' => 'Account could not be created.',
+                    'errors' => $userModel->errors(),
+                ]);
+            }
             return redirect()->back()->withInput()->with('errors', $userModel->errors());
+        }
+
+        if ($this->request->isAJAX()) {
+            return $this->response->setJSON([
+                'success' => true,
+                'message' => 'Account created! Please sign in.',
+                'redirect' => base_url('login'),
+            ]);
         }
 
         return redirect()->to('/login')->with('success', 'Account created! Please sign in.');

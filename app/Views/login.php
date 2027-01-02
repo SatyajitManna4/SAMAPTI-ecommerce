@@ -177,7 +177,7 @@
       </div>
     <?php endif; ?>
 
-    <form action="<?= base_url('/login') ?>" method="POST">
+    <form action="<?= base_url('/login') ?>" method="POST" data-ajax>
       <?= csrf_field() ?>
 
       <div class="form-group">
@@ -197,6 +197,14 @@
       Don't have an account? <a href="<?= base_url('/register') ?>">Sign up</a>
     </div>
   </div>
-
+  <script>
+     window.addEventListener('pageshow',
+     function(event){
+       if(event.persisted){
+       window.location.reload();
+      }
+    });
+</script>
+<script src="<?= base_url('js/ajax.js') ?>"></script>
 </body>
 </html>
