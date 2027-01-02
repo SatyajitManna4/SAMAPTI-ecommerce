@@ -16,9 +16,10 @@ class AuthController extends BaseController
 
     public function loginview()
     {
-        $this->response
-            ->setHeader('Cache-Control','no-store,no-cache,must-revalidate,max-age=0');
-        
+    
+        $this->response->setHeader('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0');
+        $this->response->setHeader('Pragma', 'no-cache');
+
         return view('login');
     }
 

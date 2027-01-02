@@ -10,27 +10,35 @@ class ProductController extends BaseController
 {
     public function index()
     {
-        $productModel = new ProductModel();
-        $cartModel    = new CartModel();
-        $wishlistModel= new WishlistModel();
-        $userId       = session()->get('user_id');
+        $productModel  = new ProductModel();
+        $cartModel     = new CartModel();
+        $wishlistModel = new WishlistModel();
+        $userId        = session()->get('user_id');
 
         $products = $productModel->findAll();
 
         if ($userId) {
-            $cartItems = $cartModel->where('user_id', $userId)->findAll();
-            $cartCount = array_sum(array_column($cartItems, 'quantity'));
+            $cartItems     = $cartModel->where('user_id', $userId)->findAll();
+            $cartCount     = array_sum(array_column($cartItems, 'quantity'));
             $wishlistItems = $wishlistModel->where('user_id', $userId)->findAll();
+
+            $cartProductIds     = array_column($cartItems, 'product_id');
+            $wishlistProductIds = array_column($wishlistItems, 'product_id');
         } else {
-            $cartItems = session()->get('cart') ?? [];
-            $cartCount = array_sum(array_column($cartItems, 'quantity'));
+            $cartItems     = session()->get('cart') ?? [];
+            $cartCount     = array_sum(array_column($cartItems, 'quantity'));
             $wishlistItems = session()->get('wishlist') ?? [];
+
+            $cartProductIds     = array_keys($cartItems);
+            $wishlistProductIds = array_keys($wishlistItems);
         }
 
         return view('homepage', [
-            'products'  => $products,
-            'cartCount' => $cartCount,
-            'wishlistCount' => count($wishlistItems),
+            'products'           => $products,
+            'cartCount'          => $cartCount,
+            'wishlistCount'      => count($wishlistItems),
+            'cartProductIds'     => $cartProductIds,
+            'wishlistIds'        => $wishlistProductIds,
         ]);
     }
 
@@ -38,72 +46,71 @@ class ProductController extends BaseController
     {
         $userId = session()->get('user_id');
 
-        $productModel = new ProductModel();
-        $productId    = (int) $this->request->getPost('id');
-
-        $product = $productId > 0 ? $productModel->find($productId) : null;
-
-        if (! $product) {
+        if (! $userId) {
             if ($this->request->isAJAX()) {
-                return $this->response->setStatusCode(404)->setJSON([
-                    'success' => false,
-                    'message' => 'That product is no longer available.',
-                ]);
-            }
-            return redirect()->to(base_url('wishlist'))->with('error', 'That product is no longer available.');
-        }
-
-        $wishlistModel = new WishlistModel();
-
-        if ($userId) {
-            $existing = $wishlistModel->where('user_id', $userId)
-                ->where('product_id', $productId)
-                ->first();
-
-            if (! $existing) {
-                $saved = $wishlistModel->insert([
-                    'user_id'       => $userId,
-                    'product_id'    => $productId,
-                    'product_name'  => $product['product_name'],
-                    'product_image' => $product['product_image'],
-                    'price'         => $product['price'],
-                ]);
-
-                if (! $saved) {
-                    if ($this->request->isAJAX()) {
-                        return $this->response->setStatusCode(500)->setJSON([
-                            'success' => false,
-                            'message' => 'Unable to add this product to your wishlist.',
-                        ]);
+                return $this->response->setJSON([
+                    'success'  => true,
+                    'redirect' => base_url('login'),
+                    ]);
                     }
-                    return redirect()->to(base_url('homepage'))->with('error', 'Unable to add this product to your wishlist.');
-                }
-            }
-        } else {
-            $wishlist = session()->get('wishlist') ?? [];
-            $wishlist[$productId] = [
-                'product_id'    => $productId,
-                'product_name'  => $product['product_name'],
-                'product_image' => $product['product_image'],
-                'price'         => $product['price'],
-            ];
-            session()->set('wishlist', $wishlist);
-        }
+                    return redirect()->to(base_url('login'))->with('error', 'Please log in to add items to your wishlist.');
+    }
 
+    $productModel = new ProductModel();
+    $productId    = (int) $this->request->getPost('id');
+    $product      = $productId > 0 ? $productModel->find($productId) : null;
+
+    if (! $product) {
         if ($this->request->isAJAX()) {
-            $wishlistCount = $userId
-                ? $wishlistModel->where('user_id', $userId)->countAllResults()
-                : count(session()->get('wishlist') ?? []);
-
-            return $this->response->setJSON([
-                'success' => true,
-                'message' => 'Product added to your wishlist.',
-                'wishlistCount' => $wishlistCount,
+            return $this->response->setStatusCode(404)->setJSON([
+                'success' => false,
+                'message' => 'That product is no longer available.',
             ]);
         }
-
-        return redirect()->to(base_url('homepage'))->with('success', 'Product added to your wishlist.');
+        return redirect()->to(base_url('wishlist'))->with('error', 'That product is no longer available.');
     }
+
+    $wishlistModel = new WishlistModel();
+    $existing      = $wishlistModel->where('user_id', $userId)
+        ->where('product_id', $productId)
+        ->first();
+
+    if (! $existing) {
+        $saved = $wishlistModel->insert([
+            'user_id'       => $userId,
+            'product_id'    => $productId,
+            'product_name'  => $product['product_name'],
+            'product_image' => $product['product_image'],
+            'price'         => $product['price'],
+        ]);
+
+        if (! $saved) {
+            if ($this->request->isAJAX()) {
+                return $this->response->setStatusCode(500)->setJSON([
+                    'success' => false,
+                    'message' => 'Unable to add this product to your wishlist.',
+                ]);
+            }
+            return redirect()->to(base_url('homepage'))->with('error', 'Unable to add this product to your wishlist.');
+        }
+    }
+
+    $message = $existing ? 'Product is already in your wishlist.' : 'Product added to your wishlist.';
+
+    if ($this->request->isAJAX()) {
+        $wishlistCount = $wishlistModel->where('user_id', $userId)->countAllResults();
+
+        return $this->response->setJSON([
+            'success'       => true,
+            'isWishlisted'  => true,
+            'message'       => $message,
+            'wishlistCount' => $wishlistCount,
+        ]);
+    }
+
+    return redirect()->to(base_url('homepage'))->with('success', $message);
+}
+
 
     public function viewWishlist()
     {
@@ -139,7 +146,12 @@ class ProductController extends BaseController
 
         if ($userId) {
             $wishlistModel = new WishlistModel();
-            $removed = $wishlistModel->where('user_id', $userId)->where('id', $rowId)->delete();
+            $existing = $wishlistModel->where('user_id', $userId)
+                ->where('product_id', $rowId)
+                ->first();
+            $removed = $existing
+                ? $wishlistModel->where('user_id', $userId)->where('product_id', $rowId)->delete()
+                : false;
         } else {
             $wishlist = session()->get('wishlist') ?? [];
             $removed = isset($wishlist[$rowId]);
@@ -164,6 +176,7 @@ class ProductController extends BaseController
 
             return $this->response->setJSON([
                 'success' => true,
+                'isWishlisted'  => false,
                 'message' => 'Product removed from your wishlist.',
                 'wishlistCount' => $wishlistCount,
             ]);
@@ -175,8 +188,7 @@ class ProductController extends BaseController
 
     public function addToCart()
     {
-        $userId = session()->get('user_id');
-
+        $userId       = session()->get('user_id');
         $productModel = new ProductModel();
         $productId    = (int) $this->request->getPost('id');
 
@@ -205,24 +217,33 @@ class ProductController extends BaseController
                     'quantity' => 1,
                 ];
             }
-
             session()->set('cart', $cart);
 
+            $wishlist = session()->get('wishlist') ?? [];
+            $removedFromWishlist = isset($wishlist[$productId]);
+            if ($removedFromWishlist) {
+                unset($wishlist[$productId]);
+                session()->set('wishlist', $wishlist);
+            }
+
             if ($this->request->isAJAX()) {
-                $cartCount = array_sum(array_column($cart, 'quantity'));
                 return $this->response->setJSON([
-                    'success' => true,
-                    'message' => 'Product added to your cart.',
-                    'cartCount' => $cartCount,
+                    'success'       => true,
+                    'message'       => 'Product added to your cart.',
+                    'cartCount'     => array_sum(array_column($cart, 'quantity')),
+                    'wishlistCount' => count($wishlist),
+                    'productId'     => $productId,
+                    'removedFromWishlist' => $removedFromWishlist,
                 ]);
             }
 
             return redirect()->to(base_url('homepage'));
         }
 
-        $cartModel = new CartModel();
+        $cartModel     = new CartModel();
+        $wishlistModel = new WishlistModel();
 
-        $existing = $cartModel->where('user_id', $userId) //already in cart
+        $existing = $cartModel->where('user_id', $userId)
                               ->where('product_id', $productId)
                               ->first();
 
@@ -251,13 +272,23 @@ class ProductController extends BaseController
             return redirect()->to(base_url('homepage'))->with('error', 'Unable to add this product to your cart.');
         }
 
+
+        $removedFromWishlist = $wishlistModel->where('user_id', $userId)
+            ->where('product_id', $productId)
+            ->delete();
+
         if ($this->request->isAJAX()) {
-            $cartItems = $cartModel->where('user_id', $userId)->findAll();
-            $cartCount = array_sum(array_column($cartItems, 'quantity'));
+            $cartItems     = $cartModel->where('user_id', $userId)->findAll();
+            $cartCount     = array_sum(array_column($cartItems, 'quantity'));
+            $wishlistCount = $wishlistModel->where('user_id', $userId)->countAllResults();
+
             return $this->response->setJSON([
-                'success' => true,
-                'message' => 'Product added to your cart.',
-                'cartCount' => $cartCount,
+                'success'       => true,
+                'message'       => 'Product added to your cart.',
+                'cartCount'     => $cartCount,
+                'wishlistCount' => $wishlistCount,
+                'productId'     => $productId,
+                'removedFromWishlist' => $removedFromWishlist,
             ]);
         }
 
@@ -452,4 +483,4 @@ class ProductController extends BaseController
 
         return redirect()->to(base_url('cart'))->with('orderSuccess', 'Order placed successfully!');
     }
-}
+}                 

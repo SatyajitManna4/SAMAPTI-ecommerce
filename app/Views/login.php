@@ -198,12 +198,12 @@
     </div>
   </div>
   <script>
-     window.addEventListener('pageshow',
-     function(event){
+     window.addEventListener('pageshow',function(event){
        if(event.persisted){
        window.location.reload();
       }
     });
+
 </script>
 <script src="<?= base_url('js/ajax.js') ?>"></script>
 </body>

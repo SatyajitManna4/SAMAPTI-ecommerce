@@ -245,7 +245,7 @@
                                         </form>
                                         <form action="<?= base_url('wishlist/remove') ?>" method="POST" class="d-inline" data-ajax data-ajax-reload="true">
                                             <?= csrf_field() ?>
-                                            <input type="hidden" name="id" value="<?= esc($item['id'] ?? $id) ?>">
+                                            <input type="hidden" name="id" value="<?= esc($item['product_id'] ?? $id) ?>">
                                             <button type="submit" class="remove-btn">Remove</button>
                                         </form>
                                     </div>

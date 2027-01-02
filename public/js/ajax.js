@@ -6,13 +6,20 @@ document.addEventListener('submit', async function (event) {
 
     event.preventDefault();
 
+    if (form.matches('.cart-form') && form.dataset.inCart === '1') {
+        window.location.assign(form.dataset.cartUrl);
+        return;
+    }
+
     const submitter = form.querySelector('[type="submit"]');
     if (submitter) {
         submitter.disabled = true;
     }
 
+    const requestUrl = form.getAttribute('action');
+
     try {
-        const response = await fetch(form.getAttribute('action'), {
+        const response = await fetch(requestUrl, {
             method: form.method || 'POST',
             body: new FormData(form),
             headers: {
@@ -28,7 +35,18 @@ document.addEventListener('submit', async function (event) {
             throw new Error(data.message || 'The request could not be completed.');
         }
 
-        showToast(data.message || 'Success', 'success');
+        if (data.csrf_token && data.csrf_hash) {
+            document.querySelectorAll('input[type="hidden"]').forEach(function (input) {
+                if (input.name === data.csrf_token) {
+                    input.value = data.csrf_hash;
+                }
+            });
+        }
+
+        if (data.message) {
+              showToast(data.message, 'success');
+        }
+
 
         if (typeof data.cartCount !== 'undefined') {
             document.querySelectorAll('[data-cart-count]').forEach(function (badge) {
@@ -44,6 +62,27 @@ document.addEventListener('submit', async function (event) {
             });
         }
 
+        if (form.matches('.wishlist-form')) {
+            const nextState = typeof data.isWishlisted === 'boolean'
+                ? data.isWishlisted
+                : requestUrl !== form.dataset.removeUrl;
+            setWishlistState(form, nextState);
+        }
+
+        if (form.matches('.cart-form') && data.productId) {
+            setCartState(form, true);
+        }
+
+        if (data.removedFromWishlist) {
+            const productId = form.querySelector('input[name="id"]')?.value;
+            const productWishlistForm = Array.from(document.querySelectorAll('.wishlist-form')).find(function (candidate) {
+                return candidate.querySelector('input[name="id"]')?.value === productId;
+            });
+            if (productWishlistForm) {
+                setWishlistState(productWishlistForm, false);
+            }
+        }
+
         if (data.redirect) {
             window.location.assign(data.redirect);
         } else if (form.dataset.ajaxReload === 'true') {
@@ -57,6 +96,30 @@ document.addEventListener('submit', async function (event) {
         }
     }
 });
+
+function setWishlistState(form, isAdded) {
+    const button = form.querySelector('.wishlist-btn');
+    const label = form.querySelector('.wishlist-label');
+
+    form.dataset.wishlisted = isAdded ? '1' : '0';
+    form.setAttribute('action', isAdded ? form.dataset.removeUrl : form.dataset.addUrl);
+
+    if (button) {
+        button.classList.toggle('is-added', isAdded);
+    }
+    if (label) {
+        label.textContent = isAdded ? 'Added in Wishlist' : 'Add to Wishlist';
+    }
+}
+
+function setCartState(form, isAdded) {
+    const button = form.querySelector('[type="submit"]');
+
+    form.dataset.inCart = isAdded ? '1' : '0';
+    if (button) {
+        button.textContent = isAdded ? 'Added in Cart' : 'Add to Cart';
+    }
+}
 
 function showToast(message, type) {
     let toast = document.getElementById('ajax-toast');
@@ -84,4 +147,11 @@ function showToast(message, type) {
     toast.hideTimer = window.setTimeout(function () {
         toast.remove();
     }, 3500);
+
+
+    window.addEventListener('pageshow', function (event) {
+    if (event.persisted) {
+        window.location.reload();
+    }
+    });
 }
